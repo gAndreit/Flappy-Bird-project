@@ -1,0 +1,25 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Flask Server",
+			"type": "shell",
+			"command": "C:/Users/Andrei/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"app.py"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Flappy Bird Flask Server",
+			"type": "shell",
+			"command": "C:/Users/Andrei/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"app.py"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
